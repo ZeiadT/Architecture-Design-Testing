@@ -14,13 +14,13 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Lab_1">
         <activity
-            android:name=".controller.AllMoviesActivity"
+            android:name=".presentation.allmovies.view.activity.AllProductsActivity"
             android:exported="false" />
         <activity
-            android:name=".controller.FavActivity"
+            android:name=".presentation.favourites.view.activity.FavActivity"
             android:exported="false" />
         <activity
-            android:name=".controller.MainActivity"
+            android:name=".presentation.main.MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

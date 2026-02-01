@@ -6,8 +6,8 @@ import androidx.room.Database;
 import androidx.room.Room;
 import androidx.room.RoomDatabase;
 
-import com.example.lab_1.model.datasource.local.LocalFavouriteDataSource;
-import com.example.lab_1.model.dto.ProductDTO;
+import com.example.lab_1.data.datasource.local.LocalFavouriteDataSource;
+import com.example.lab_1.data.dto.ProductDTO;
 
 @Database(entities = {ProductDTO.class}, version = 1)
 public abstract class AppDatabase extends RoomDatabase {
